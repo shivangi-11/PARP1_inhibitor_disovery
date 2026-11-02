@@ -11,7 +11,7 @@ The data has been preprocessed using KNIME analytics platform
 
 ### Dataset Files
 - training_data_final.csv
-- validation_data_final.csv
+- val_data_final.csv
 - test_data_final.csv
 
 ### Trained Models
