@@ -4,7 +4,7 @@ This directory contains molecular docking and post-docking analysis results for 
 
 Contents
 
-Prime MM/GBSA: Rescoring results for 869 docking poses corresponding to 213 compounds.
+Prime MM/GBSA: Rescoring results for 869 docking poses corresponding to 682 compounds.
 
 Clustering: 96 clusters and cluster membership information for 149 shortlisted compounds.
 
