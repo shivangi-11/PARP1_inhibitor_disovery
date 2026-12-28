@@ -20,7 +20,7 @@ inhibitor discovery and characterisation.
 | 3. Hard-voting ensembles; consensus = predicted active by >= 3 of 5 fingerprint ensembles (no probability threshold) | Python | `scripts/04_voting.py`, `results_maybridge_screening/` |
 | 4. Docking (Glide SP/XP) and Prime MM/GBSA, **receptor PDB 5A00**; PDB 7AAD only for validation | Schrodinger 2024-3 | `results_molecular_docking/` |
 | 5. MD (100 ns) and MM/PBSA | GROMACS 2024.1, g_mmpbsa | `results_md_mmpbsa/` |
-| 6. Scaffold and similarity analysis (Tables S8) | Python + RDKit | `scripts/05_similarity_analysis.py` |
+| 6. Scaffold and similarity analysis (Tables S8) | Python + RDKit | `scripts/novelty_analysis.py` |
 
 Steps 1, 4 and 5 are performed in graphical or commercial software and are
 not scripted; their outputs are provided and the settings are given in the
@@ -53,6 +53,6 @@ atom-pair (`ap`) ensemble uses the default members (SVM ANN XGB KNN RF).
 **Screening:** `04_voting.py --screen_file <library file>` applies a
 fingerprint ensemble to the Maybridge file (`maybridge_data_maccs.csv`, etc.).
 
-**Similarity analysis:** `python scripts/05_similarity_analysis.py` reproduces
+**Similarity analysis:** `python scripts/novelty_analysis.py` reproduces
 Table S8 (requires RDKit).
 
